@@ -56,10 +56,6 @@ object ArtefactX1 {
   </a>
 </p>
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ArtefactX1&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
 ---
 
 ### 🚀 Featured Projects
