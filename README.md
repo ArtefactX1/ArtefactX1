@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ArtefactX1&fontAlign=50&fontAlignY=40&desc=Android%20%7C%20Web%20%7C%20AR%20Scanner%20Dev&descAlign=50&descAlignY=65&color=gradient&customColorList=0,2,2,5,30" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Android+Native+%E2%80%A2+Kotlin+%2B+Compose;DocScan+AR+Builder+%F0%9F%93%84;Codecamp+%26+Open+Source+Enthusiast;Always+shipping+%F0%9F%9A%80" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Always+shipping+%F0%9F%9A%80" alt="typing" />
 </p>
 
 <p align="center">
@@ -103,22 +103,12 @@ Custom map implementation
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-#### 🎵 [67gurtmusic](https://github.com/ArtefactX1/67gurtmusic)
-> Music project
-
-`TypeScript`
-
-</td>
-<td width="50%">
+<td colspan="2" align="center">
 
 #### ✅ [Responsi2-Todo-List](https://github.com/ArtefactX1/Responsi2-Todo-List)
 > Responsi 2 - Todo List app
 
-`PHP`
-
-Simple & functional
+`PHP` — Simple & functional
 
 </td>
 </tr>
@@ -126,20 +116,15 @@ Simple & functional
 
 ---
 
-### 📈 Metrics (Lowlighter)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/main/metrics.svg" width="95%" onerror="this.style.display='none'" />
-  <!-- Jika mau full metrics, pasang workflow metrics lowlighter -->
-</p>
-
----
-
 ### 🐍 Watch my contribution graph get eaten
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/snake.svg" alt="snake" />
+  <img src="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/github-snake-dark.svg" alt="snake" />
 </p>
+
+<!-- Metrics optional: aktifkan lowlighter/metrics workflow kalau mau, 
+     kalau belum ada file metrics.svg jangan ditampilkan biar gak broken image -->
+<!-- Snake: workflow .github/workflows/snake.yml sudah siap, run di Actions biar output branch ke-generate -->
 
 ---
 
