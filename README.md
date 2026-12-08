@@ -62,7 +62,7 @@ object ArtefactX1 {
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 #### 📄 [docscan-ar](https://github.com/ArtefactX1/docscan-ar)
 > Pemindai dokumen Android native dengan AR guide
@@ -74,12 +74,12 @@ object ArtefactX1 {
 - Auto-capture + perspective warp
 
 </td>
-<td width="50%">
+<td width="50%" align="center" valign="middle">
 
 #### 🗺️ [PBBMap](https://github.com/ArtefactX1/PBBMap)
 > Map project (fork MakotoTU/PBBMap)
 
-`Kotlin` 
+`Kotlin`
 
 Custom map implementation
 
