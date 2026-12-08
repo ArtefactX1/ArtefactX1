@@ -50,20 +50,22 @@ object ArtefactX1 {
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ArtefactX1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtefactX1&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" />
+  <a href="https://github.com/ArtefactX1">
+    <img src="https://github-readme-stats.vercel.app/api?username=ArtefactX1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800" height="160" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtefactX1&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=1800" height="160" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArtefactX1&theme=tokyonight&hide_border=true&mode=weekly" width="60%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ArtefactX1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
+  <img src="https://streak-stats.demolab.com?user=ArtefactX1&theme=tokyonight&hide_border=true" width="60%" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArtefactX1&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ArtefactX1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
 </p>
 
 ---
@@ -95,16 +97,6 @@ Custom map implementation
 
 </td>
 </tr>
-<tr>
-<td colspan="2" align="center">
-
-#### ✅ [Responsi2-Todo-List](https://github.com/ArtefactX1/Responsi2-Todo-List)
-> Responsi 2 - Todo List app
-
-`PHP` — Simple & functional
-
-</td>
-</tr>
 </table>
 
 ---
@@ -112,12 +104,14 @@ Custom map implementation
 ### 🐍 Watch my contribution graph get eaten
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/github-snake-dark.svg" alt="snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/github-snake-dark.svg" />
+  </picture>
+  <br/>
+  <sub>Snake akan muncul setelah Action <code>Generate Snake</code> di-run sekali — buka tab Actions > Run workflow</sub>
 </p>
-
-<!-- Metrics optional: aktifkan lowlighter/metrics workflow kalau mau, 
-     kalau belum ada file metrics.svg jangan ditampilkan biar gak broken image -->
-<!-- Snake: workflow .github/workflows/snake.yml sudah siap, run di Actions biar output branch ke-generate -->
 
 ---
 
