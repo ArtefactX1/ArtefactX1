@@ -51,21 +51,17 @@ object ArtefactX1 {
 
 <p align="center">
   <a href="https://github.com/ArtefactX1">
-    <img src="https://github-readme-stats.vercel.app/api?username=ArtefactX1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800" height="160" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtefactX1&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=1800" height="160" />
+    <img src="https://github-stats-extended.vercel.app/api?username=ArtefactX1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800" height="160" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArtefactX1&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=1800" height="160" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ArtefactX1&theme=tokyonight&hide_border=true" width="60%" />
+  <img src="https://nirzak-streak-stats.vercel.app?user=ArtefactX1&theme=tokyonight&hide_border=true" width="60%" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArtefactX1&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ArtefactX1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
 </p>
 
 ---
