@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Zacky%20ArtefactX1&fontAlign=50&fontAlignY=40&desc=Android%20%7C%20Web%20%7C%20AR%20Scanner%20Dev&descAlign=50&descAlignY=65&color=gradient&customColorList=0,2,2,5,30" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ArtefactX1&fontAlign=50&fontAlignY=40&desc=Android%20%7C%20Web%20%7C%20AR%20Scanner%20Dev&descAlign=50&descAlignY=65&color=gradient&customColorList=0,2,2,5,30" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Android+Native+%E2%80%A2+Kotlin+%2B+Compose;DocScan+AR+Builder+%F0%9F%93%84;Codecamp+%26+Open+Source+Enthusiast;Always+shipping+%F0%9F%9A%80" alt="typing" />
