@@ -27,12 +27,6 @@ object ArtefactX1 {
 }
 ```
 
-- 🔭 Lagi ngerjain **DocScan AR** — kamera → sensor fusion → auto-capture → OCR → PDF searchable (100% lokal)
-- 🌱 Belajar **Computer Vision** & **Sensor Fusion** buat AR overlay tanpa ARCore
-- ⚡ Fun fact: `abiFilters` cuma `arm64-v8a` biar APK tetap ramping 😅
-- 📫 Reach me: [@ArtefactX1](https://github.com/ArtefactX1)
-
----
 
 ### 🛠️ Tech Stack
 
