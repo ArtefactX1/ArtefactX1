@@ -57,11 +57,7 @@ object ArtefactX1 {
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app?user=ArtefactX1&theme=tokyonight&hide_border=true" width="60%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArtefactX1&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ArtefactX1&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 ---
