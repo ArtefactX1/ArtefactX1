@@ -17,11 +17,11 @@
 ```kotlin
 object ArtefactX1 {
     val name = "Zacky"
-    val role = "Android Native Developer"
+    val role = "Sleep"
     val location = "Indonesia 🇮🇩"
-    val stack = listOf("Kotlin", "Jetpack Compose", "CameraX", "OpenCV", "ML Kit", "TypeScript", "PHP")
+    val stack = listOf("Kotlin", "Jetpack Compose", "TypeScript", "PHP")
     val currentProject = "DocScan AR — pemindai dokumen lokal + AR guide"
-    val motto = "Build local, ship fast, no backend needed"
+    val motto = "Fesnukin ajalah"
     
     fun daily() = code() + learn() + ship()
 }
