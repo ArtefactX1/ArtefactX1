@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ArtefactX1&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
   <img src="https://img.shields.io/github/followers/ArtefactX1?label=Followers&style=flat&color=0e75b6" alt="followers" />
-  <img src="https://img.shields.io/badge/focus-Android%20%7C%20AR%20%7C%20OCR-3DDC97?style=flat" alt="focus" />
+  <img src="https://img.shields.io/badge/focus-Android%20%7C%20Web-3DDC97?style=flat" alt="focus" />
 </p>
 
 ---
@@ -62,26 +62,23 @@ object ArtefactX1 {
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td>
 
 #### 📄 [docscan-ar](https://github.com/ArtefactX1/docscan-ar)
 > Pemindai dokumen Android native dengan AR guide
 
-`Kotlin` `Compose` `CameraX` `OpenCV` `ML Kit` `PdfBox`
-
-- Sensor fusion (bukan ARCore)
-- 100% offline, no backend
-- Auto-capture + perspective warp
+`Kotlin` `Compose` `CameraX` `OpenCV` `ML Kit` `PdfBox`  
+Sensor fusion (bukan ARCore) · 100% offline, no backend · Auto-capture + perspective warp
 
 </td>
-<td width="50%" align="center" valign="middle">
+</tr>
+<tr>
+<td>
 
 #### 🗺️ [PBBMap](https://github.com/ArtefactX1/PBBMap)
 > Map project (fork MakotoTU/PBBMap)
 
-`Kotlin`
-
-Custom map implementation
+`Kotlin` · Custom map implementation
 
 </td>
 </tr>
