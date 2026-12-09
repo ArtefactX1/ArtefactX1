@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ArtefactX1&fontAlign=50&fontAlignY=40&desc=Android%20%7C%20Web&descAlign=50&descAlignY=65&color=gradient&customColorList=0,2,2,5,30" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Always+shipping+%F0%9F%9A%80" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?snakfont=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Always+shipping+%F0%9F%9A%80" alt="typing" />
 </p>
 
 <p align="center">
@@ -95,7 +95,6 @@ Sensor fusion (bukan ARCore) · 100% offline, no backend · Auto-capture + persp
     <img alt="github contribution snake" src="https://raw.githubusercontent.com/ArtefactX1/ArtefactX1/output/github-snake-dark.svg" />
   </picture>
   <br/>
-  <sub>Snake akan muncul setelah Action <code>Generate Snake</code> di-run sekali — buka tab Actions > Run workflow</sub>
 </p>
 
 ---
